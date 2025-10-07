@@ -27,6 +27,8 @@ function setup() {
   handPose.detectStart(video, gotHands);
 }
 
+
+
 function draw() {
   image(video, 0, 0);
 
@@ -59,11 +61,7 @@ function draw() {
     }
   }
 
-  // --- REMOVED ---
-  // The old code that drew text ON the canvas is deleted from here.
 
-  // --- ADDED ---
-  // Update the new HTML dashboard elements
   updateDashboard();
 }
 
